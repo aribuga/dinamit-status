@@ -76,6 +76,6 @@ Karakter, mekân, video yönlendirmesi ve taslak kontrolü ayrı adımlara taş�
 
 ---
 
-Bu sayfa elle güncellenir. Sayılar katalog kapsamını gösterir. Denemelerin sonuçları doğrulandıkça buraya eklenir.
+Ana dala birleştirilen değişiklikler bu sayfaya otomatik özetlenir. Doğrudan gönderimler bu akışın dışında kalır. Sayılar katalog kapsamını gösterir. Test sonuçları doğrulandıkça eklenir.
 
 [Değişiklik geçmişi](https://github.com/aribuga/dinamit-status/commits/main/) · [Başa dön](#)
