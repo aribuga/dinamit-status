@@ -70,7 +70,7 @@ Kamera cepheye paralel yükselir. Hız değişirken pencere çizgileri ve son du
 Oyuncunun bir ayrıntıyı fark ettiği anla seyircinin onu gördüğü anı ayrı ayrı planlamak için çekim notları eklendi. Öneriler henüz denenmedi.
 
 **26.12.2026 / Durum takibi**  
-Başlangıç rehberinden artık doğrudan bu sayfaya ulaşabilirsiniz.
+Ana dala birleştirilen pull request’ler için otomatik özet akışı kuruldu. İlk güncellemede çekim notları bu sayfaya aktarıldı.
 
 **26.12.2026 / Dinamit**  
 Codex için tek klasörden başlangıç hazırlandı. Beceri listesi, denemeler ve sürüm notları bu sayfada toplandı.
