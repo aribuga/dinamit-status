@@ -65,6 +65,13 @@ Kamera cepheye paralel yükselir. Hız değişirken pencere çizgileri ve son du
 ## Gelişmeler
 {: #gelismeler }
 
+<!-- update:1 -->
+**26.12.2026 / Çekim planlama**  
+Oyuncunun bir ayrıntıyı fark ettiği anla seyircinin onu gördüğü anı ayrı ayrı planlamak için çekim notları eklendi. Öneriler henüz denenmedi.
+
+**26.12.2026 / Durum takibi**  
+Başlangıç rehberinden artık doğrudan bu sayfaya ulaşabilirsiniz.
+
 **26.12.2026 / Dinamit**  
 Codex için tek klasörden başlangıç hazırlandı. Beceri listesi, denemeler ve sürüm notları bu sayfada toplandı.
 
